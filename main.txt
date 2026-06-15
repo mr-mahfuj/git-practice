@@ -1,1 +1,4 @@
 this is a main branch(updated)
+
+updating the main.txt file for cheking whether the git tree shows the branches properly.
+
